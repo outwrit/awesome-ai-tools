@@ -210,6 +210,7 @@ A curated collection of the **best AI tools** categorized for easy discovery. Co
 | [Motion AI Email](https://www.usemotion.com/email) | AI-generated email replies and triage in inbox.               | Paid     | Included in Motion trial          |
 | [Fathom](https://fathom.video)                     | Free Zoom AI meeting assistant with summaries and insights.   | Free     | Unlimited free use                |
 | [Bardeen](https://www.bardeen.ai)                  | AI automation tool to build browser workflows without code.   | Free     | 100% free                         |
+| [CallURL](https://callurl.com)                     | Builds shareable AI call apps that handle phone calls.        | Free     | No sign-up or credit card required |
 | [Text Blaze](https://blaze.today)                  | AI-powered text automation and templates.                     | Freemium | Free plan with 20 snippets        |
 
 ---
